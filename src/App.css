@@ -1,0 +1,35 @@
+/* Course Section */
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.course-card {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 1.25rem;
+  text-align: left;
+}
+
+.course-level {
+  display: inline-block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #61dafb;
+  margin-bottom: 0.4rem;
+}
+
+.course-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.75rem;
+  color: #ffffff;
+}
+
+.course-card p {
+  color: #ccc;
+  margin-bottom: 0.35rem;
+  font-size: 0.95rem;
+}
